@@ -1,7 +1,7 @@
 # CGPA Calculator
 ## Description
 A simple CGPA Calculator developed in C++ using Object-Oriented Programmming (OOP).
-This program calculates thge CGPA based on the grades and credit hours entered by the users.
+This program calculates the CGPA based on the grades and credit hours entered by the users.
 ## Technologies  Used
 - C++
 - Object-Oriented Programming (OOP)
