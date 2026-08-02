@@ -10,4 +10,5 @@ This program calculates the CGPA based on the grades and credit hours entered by
   2. Run the executable.
   3. Enter grades and credit hours.
   4. View the calculated CGPA.
-     
+# Author
+SUSHMA KUMARI
